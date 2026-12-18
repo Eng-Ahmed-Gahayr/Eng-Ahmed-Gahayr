@@ -1,12 +1,5 @@
 # Hi there 👋, I'm Eng Ahmed Mohamed Gahayr
-
-<p align="left">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8¢er=false&vCenter=true&width=520&lines=Full-Stack+Web+Developer+%7C+React+%26+SQL;Software+Engineer+(C%23+%26+JS);GIS+%26+Spatial+Data+Specialist" alt="Typing SVG" />
-  </a>
-</p>
-
-### Full-Stack Web Developer | Software Engineer | GIS Specialist
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&width=560&lines=Full-Stack+Web+Developer+%7C+React+%26+SQL;Software+Engineer+(C%23+%26+JS);GIS+%26+Spatial+Data+Specialist)](https://git.io/typing-svg)
 📍 Based in **Hargeisa, Somaliland** | 🎓 Full-Stack Web Development Student at **Telesom Academy**
 
 I am passionate about building practical, scalable software solutions that solve real-world problems—from school and restaurant management systems to business inventory tools. I enjoy turning core logic into clean, functional prototypes before crafting sleek, responsive user interfaces.
