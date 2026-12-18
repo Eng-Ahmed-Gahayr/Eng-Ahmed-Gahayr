@@ -1,5 +1,5 @@
 # Hi there 👋, I'm Eng Ahmed Mohamed Gahayr
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&width=560&lines=Full-Stack+Web+Developer+%7C+MERN+Stack+%26;Software+Engineer+%28C%23+%26+JS%29;GIS+%26+Spatial+Data+Specialist)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&width=560&lines=Full-Stack+Web+Developer+%7C+MERN+Stack+26;Software+Engineer+%28C%23+%26+JS%29;GIS+%26+Spatial+Data+Specialist)](https://git.io/typing-svg)
 
 📍 Based in **Hargeisa, Somaliland** | 🎓 Full-Stack Web Development Student at **Telesom Academy**
 
