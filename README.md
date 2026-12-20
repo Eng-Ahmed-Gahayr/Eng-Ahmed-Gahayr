@@ -2,11 +2,11 @@
 
 <div align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=false&vCenter=true&width=540&lines=Full-Stack+Web+Developer+%7C+React+%26+SQL;Software+Engineer+(C%23%2C+JS+%26+Node.js);GIS+%26+Spatial+Data+Specialist" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8¢er=false&vCenter=true&width=540&lines=Full-Stack+Web+Developer+%7C+React+%26+SQL;Software+Engineer+(C%23%2C+JS+%26+Node.js);GIS+%26+Spatial+Data+Specialist" alt="Typing SVG" />
   </a>
 </div>
 
-📍 **Hargeisa, Somaliland** &nbsp;|&nbsp; 🎓 **Full-Stack Web Development Student** @ **Telesom Academy**
+📍 **Hargeisa, Somaliland**  |  🎓 **Full-Stack Web Development Student** @ **Telesom Academy**
 
 I build practical, scalable software for real-world operations—from school and restaurant management systems to inventory and backend workflows. My focus is turning core logic into reliable, maintainable systems before polishing responsive interfaces.
 
@@ -76,16 +76,6 @@ I build practical, scalable software for real-world operations—from school and
 - Designing localized software tools for schools, retail, and hospitality in **Hargeisa**.
 
 ---
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="./assets/stats.svg" alt="Eng Ahmed Mohamed Gahayr's GitHub Stats" />
-  <img src="./assets/top-langs.svg" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="./assets/streak.svg" alt="GitHub Streak Stats" />
-</p>
 
 ### 🤝 Connect
 
