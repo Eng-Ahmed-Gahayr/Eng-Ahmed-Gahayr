@@ -3,11 +3,11 @@
 # 👋 Hi there, I'm Eng Ahmed Mohamed Gahayr
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8¢er=true&vCenter=true&width=540&lines=Full-Stack+Web+Developer;Software+Engineering+Enthusiast;React+%7C+JavaScript+%7C+Node.js;Meta+Certified+Front-End+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&lines=Full-Stack+Web+Developer;Software+Engineering+Enthusiast;React+%7C+JavaScript+%7C+Node.js;Meta+Front-End+Development+Certificate" alt="Typing SVG" />
 </a>
 
 <p>
-  📍 <b>Hargeisa, Somaliland</b>  |  🎓 <b>Full-Stack Web Development Student @ Telesom Academy</b>
+  📍 <b>Hargeisa, Somaliland</b> | 🎓 <b>Full-Stack Web Development Student @ Telesom Academy</b>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=Eng-Ahmed-Gahayr&label=Profile%20views&color=38BDF8&style=flat-square" alt="Profile Views" />
@@ -30,7 +30,8 @@ I am a **Full-Stack Web Developer** focused on building practical, reliable soft
 
 ## 🛠️ Tech Stack & Tools
 
-<p align="left"><b>Frontend</b></p>
+**Frontend**
+
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
@@ -40,7 +41,8 @@ I am a **Full-Stack Web Developer** focused on building practical, reliable soft
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
 </p>
 
-<p align="left"><b>Backend & Desktop</b></p>
+**Backend & Desktop**
+
 <p align="left">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
@@ -48,14 +50,16 @@ I am a **Full-Stack Web Developer** focused on building practical, reliable soft
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
 </p>
 
-<p align="left"><b>Databases</b></p>
+**Databases**
+
 <p align="left">
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
 </p>
 
-<p align="left"><b>Tools & Workflow</b></p>
+**Tools & Workflow**
+
 <p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -69,11 +73,12 @@ I am a **Full-Stack Web Developer** focused on building practical, reliable soft
 
 | Project | Tech Stack | Overview |
 | :--- | :--- | :--- |
-| [**School Management System**](https://github.com/Eng-Ahmed-Gahayr/School-Management-system-Tls-Assignment) | React, React Router, JS, MySQL *(in progress)* | Multi-page app covering Home, Registration, Finance, Staff, Classes, and Students with sidebar navigation. |
+| [**School Management System**](https://github.com/Eng-Ahmed-Gahayr/School-Management-system-Tls-Assignment) | React, React Router, JavaScript, MySQL *(in progress)* | Multi-page application covering Home, Registration, Finance, Staff, Classes, and Students with sidebar navigation. |
 | **Jumeirah Restaurant Management System** | C#, SQL Server | Desktop application built in **4 days**, structured around relational tables, ER diagrams, and daily operational tracking. |
 | **Personal Portfolio & Semantic CV** | HTML5, CSS3 | Responsive single-page semantic portfolio highlighting milestones, skills, and credentials. |
 
 ### 📂 Other Active Repositories
+
 - [**middleware**](https://github.com/Eng-Ahmed-Gahayr/middleware) — Request-handling patterns and JavaScript middleware experiments.
 - [**Node-js**](https://github.com/Eng-Ahmed-Gahayr/Node-js) — Backend JavaScript and REST API practice.
 
@@ -81,19 +86,21 @@ I am a **Full-Stack Web Developer** focused on building practical, reliable soft
 
 ## 🏅 Certifications & Education
 
-- **Full-Stack Web Development** — *Telesom Academy*  
-  Hands-on program covering frontend/backend engineering, database design, and real-world software workflows.
+**Full-Stack Web Development — Telesom Academy**
+
+Hands-on learning covering frontend/backend development, database design, and practical software development workflows.
 
 <details>
-  <summary><b>Introduction to Front-End Development — Meta (Coursera)</b>  <i>(Click to view details)</i></summary>
-  <br />
-  <ul>
-    <li><b>Issuing Organization:</b> Meta</li>
-    <li><b>Learning Platform:</b> Coursera</li>
-    <li><b>Issue Date:</b> December 19, 2026</li>
-    <li><b>Credential ID:</b> <code>VQUQI1LYUKHQ</code></li>
-  </ul>
-  🔗 <a href="https://coursera.org/verify/VQUQI1LYUKHQ"><b>Verify Official Certificate</b></a>
+  <summary><b>Introduction to Front-End Development — Meta (Coursera)</b> <i>(Click to view details)</i></summary>
+
+- **Issuing Organization:** Meta
+- **Learning Platform:** Coursera
+- **Issue Date:** December 19, 2026
+- **Credential Type:** Online Course Certificate
+- **Credential ID:** `VQUQI1LYUKHQ`
+
+🔗 [**Verify Official Certificate**](https://coursera.org/verify/VQUQI1LYUKHQ)
+
 </details>
 
 ---
