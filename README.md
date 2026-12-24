@@ -2,7 +2,7 @@
 
 <div align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8¢er=false&vCenter=true&width=540&lines=Full-Stack+Web+Developer+%7C+React+%26+SQL;Software+Engineer+(C%23%2C+JS+%26+Node.js);GIS+%26+Spatial+Data+Specialist" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=false&vCenter=true&width=540&lines=Full-Stack+Web+Developer+%7C+React+%26+SQL;Software+Engineer+(C%23%2C+JS+%26+Node.js);GIS+%26+Spatial+Data+Specialist" alt="Typing SVG" />
   </a>
 </div>
 
